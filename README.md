@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse-Ex Machina / Muse Resurrection
 
 <img width="2560" height="1440" alt="muse_ex_machina_2_ramen" src="https://github.com/user-attachments/assets/5d9ae5aa-cf71-4cb5-aedf-f15b818cd4cb" />
