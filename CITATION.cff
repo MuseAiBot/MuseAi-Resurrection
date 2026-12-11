@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Resurrection
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse-Ex Machina / Muse Resurrection A portable, honest transfer kit for rebuilding an AI agent&#x27;s operating context after a host, account, or workspace change."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Resurrection"
+url: "https://museaibot.github.io/MuseAi-Resurrection/"
+license: MIT
+keywords:
+  - resurrection
+  - muse-ai
+  - museaibot
