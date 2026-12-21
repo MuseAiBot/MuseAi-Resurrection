@@ -2,7 +2,7 @@
 
 # MuseAi-Resurrection
 
-![Resurrection](assets/hero.svg)
+
 > Muse-Ex Machina / Muse Resurrection A portable, honest transfer kit for rebuilding an AI agent's operating context after a host, account, or workspace change.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
